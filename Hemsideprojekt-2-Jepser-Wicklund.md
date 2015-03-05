@@ -1,4 +1,4 @@
-**Planering**
+# Planering
 ***
 Kundbeskrivning: Jag ska göra en sida åt en ny startad Kock gymnasiet i Stockholm. 
 ***
