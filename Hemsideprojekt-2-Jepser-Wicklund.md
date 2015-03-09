@@ -2,7 +2,7 @@
 ###
 Skola: Stockholm Gourmet.
 ###
-Kundbeskrivning: Stockholm Gourmet är en ny startad kock gymnasium som utbildar framtida kockar. De vill ha någon som kan skapa en webbsida åt de.   
+Kundbeskrivning: Stockholm Gourmet är en ny startad kock gymnasium som utbildar framtida kockar. De vill ha någon som kan skapa en webbsida åt de, de vill att man ska kunna se vad det finns för program och nyheter    
 ###
 Målgrupper: Sökande elever vill se vad för ämnen som ingår i programmet och naturligtvis vad det finns för programm, de vill veta info om lärarna om de är pedagogiska. De måste kunna hitta till skolan, så därför ska det finnas adress, telefon nummer och mail, deras föräldrar vill kunna kontakta gymnasiet och ställa frågor. Jobb sökande vill kunna hitta och kontakta skolan om det finns jobb. 
 ###
