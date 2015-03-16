@@ -13,4 +13,10 @@ Persona nr2: Johan 15 år ska söka till ett gymnasium, han hade A i hemkunskap 
 Scenario nr1: Erik har precis fått sparken från Grand hotel, för att han tycker att det är jobbigt att gå upp 5 på morgonen. Eftersom att han tycker det är kul att undervisa så vill han söka jobb som lärare. Men de flesta gymnasium har inga lediga jobb. Men då såg han i tidningen att det skulle öppna ett nytt kock gymnasium. I tidningen fanns det en adress till en hemsida ifall att man vill kontakta de. 
 ###
 Scenario nr2: Johan vill söka till en kock skola han tycker att det är viktigt att se vilka program det finns, att läsa om skolan och självklart vill han veta vad det krävs för att komma in. Han har tittat på många skolor men de han har kollat på ska man ha 230 poäng i medianen. Johan har inte direkt top betyg. På tåget såg han en reklamskylt om att Stockholm Gourmet öppnar i centrala Stockholm. Men de har ingen kontakt kontakt information.  
+###
+Färgtema: Grön monokrom
+###
+Sitemap 
 
+*Första sidan kan du se nyheter och olika aktiviteter. 
+*
