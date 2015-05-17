@@ -14,7 +14,7 @@ Scenario nr1: Erik har precis fått sparken från Grand hotel, för att han tyck
 ###
 Scenario nr2: Johan vill söka till en kock skola han tycker att det är viktigt att se vilka program det finns, att läsa om skolan och självklart vill han veta vad det krävs för att komma in. Han har tittat på många skolor men de han har kollat på ska man ha 230 poäng i medianen. Johan har inte direkt top betyg. På tåget såg han en reklamskylt om att Stockholm Gourmet öppnar i centrala Stockholm. Men de har ingen kontakt kontakt information.  
 ###
-Färgtema: Komplementär, blått och orange. Jag valde dessa färger för att  
+Färgtema: Komplementär, blått och orange. Jag valde dessa färger för att   
 ###
 Sitemap 
 
@@ -22,5 +22,5 @@ Sitemap
 * Våra program kan man se vilka ämnen man läser på de olika programmen även vad som krävs.
 * Om oss läser du allmänt om skolan. 
 * Kontakta oss kan du hitta skolans mail och telefon nummer. 
-* Galleri kan du se olika maträtter som elever har gjort. 
+
 ###
